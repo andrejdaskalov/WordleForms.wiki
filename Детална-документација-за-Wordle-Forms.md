@@ -44,3 +44,7 @@ public LetterBoxState State { get; set; }
 `public LinkedList<LinkedList<LetterBox>> WordsOnTable;` е листа од сите зборови(а тие самите се листа од букви), и ја преставува целата табла на играње во форма на ***поврзани вгнезгени листи***.
 
 Повеќе информации за оваа класа има во нејзината [страница во документацијата](https://github.com/andrejdaskalov/WordleForms/wiki/Board-%D0%BA%D0%BB%D0%B0%D1%81%D0%B0).
+
+## Класен дијаграм
+![wordleformsclasses drawio(1)](https://user-images.githubusercontent.com/41647331/176517524-0d04816c-4a52-463d-a52f-ecb594d1103f.png)
+
