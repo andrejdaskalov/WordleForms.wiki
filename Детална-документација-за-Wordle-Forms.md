@@ -45,6 +45,6 @@ public LetterBoxState State { get; set; }
 
 Повеќе информации за оваа класа има во нејзината [страница во документацијата](https://github.com/andrejdaskalov/WordleForms/wiki/Board-%D0%BA%D0%BB%D0%B0%D1%81%D0%B0).
 
-## Класен дијаграм
+### Класен дијаграм
 ![wordleformsclasses drawio(1)](https://user-images.githubusercontent.com/41647331/176517524-0d04816c-4a52-463d-a52f-ecb594d1103f.png)
 
