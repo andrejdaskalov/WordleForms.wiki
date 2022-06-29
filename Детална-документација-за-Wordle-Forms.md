@@ -43,4 +43,4 @@ public LetterBoxState State { get; set; }
 `public LinkedListNode<LinkedList<LetterBox>> CurrentWord;` го преставува зборот (редицата) која е моментално во фокус. Замотана е во `LinkedListNode` за да може лесно да се движиме на следен збор.  
 `public LinkedList<LinkedList<LetterBox>> WordsOnTable;` е листа од сите зборови(а тие самите се листа од букви), и ја преставува целата табла на играње во форма на ***поврзани вгнезгени листи***.
 
-Повеќе информации за оваа класа има во нејзината страница во документацијата.
+Повеќе информации за оваа класа има во нејзината [страница во документацијата](https://github.com/andrejdaskalov/WordleForms/wiki/Board-%D0%BA%D0%BB%D0%B0%D1%81%D0%B0).
