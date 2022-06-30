@@ -48,6 +48,16 @@ public LetterBoxState State { get; set; }
 ### VirtualKeyboard
 оваа класа содржи објекти од тип `Key` (класи дефинирани во овој проект), и тие имаат единствена функција да ја прикажуваат тастатурата.  Слични на LetterBox.
 
+### UserScore
+Класата содржи информации за број на победи, вкупно завршени игри и распределба на бројот на обиди до победа.  
+```cs
+public int GamesPlayed { get; set; }
+public int Wins { get; set; }
+public Dictionary<int,int> NumberOfGuesses { get; set; }
+```
+
+
+
 ### Класен дијаграм
 ![wordleformsclasses drawio(1)](https://user-images.githubusercontent.com/41647331/176517524-0d04816c-4a52-463d-a52f-ecb594d1103f.png)
 
