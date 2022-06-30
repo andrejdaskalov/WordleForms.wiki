@@ -43,7 +43,10 @@ public LetterBoxState State { get; set; }
 `public LinkedListNode<LinkedList<LetterBox>> CurrentWord;` го преставува зборот (редицата) која е моментално во фокус. Замотана е во `LinkedListNode` за да може лесно да се движиме на следен збор.  
 `public LinkedList<LinkedList<LetterBox>> WordsOnTable;` е листа од сите зборови(а тие самите се листа од букви), и ја преставува целата табла на играње во форма на ***поврзани вгнезгени листи***.
 
-Повеќе информации за оваа класа има во нејзината [страница во документацијата](https://github.com/andrejdaskalov/WordleForms/wiki/Board-%D0%BA%D0%BB%D0%B0%D1%81%D0%B0).
+Повеќе информации за оваа класа има во нејзината [страница во документацијата](https://github.com/andrejdaskalov/WordleForms/wiki/Board-%D0%BA%D0%BB%D0%B0%D1%81%D0%B0).  
+
+### VirtualKeyboard
+оваа класа содржи објекти од тип `Key` (класи дефинирани во овој проект), и тие имаат единствена функција да ја прикажуваат тастатурата.  Слични на LetterBox.
 
 ### Класен дијаграм
 ![wordleformsclasses drawio(1)](https://user-images.githubusercontent.com/41647331/176517524-0d04816c-4a52-463d-a52f-ecb594d1103f.png)
