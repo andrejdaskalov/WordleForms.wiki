@@ -55,9 +55,10 @@ public int GamesPlayed { get; set; }
 public int Wins { get; set; }
 public Dictionary<int,int> NumberOfGuesses { get; set; }
 ```
-
+класата е серијализибилна и се сместува во бинарен формат во фолдерот `Documents` кај секој корисник.
 
 
 ### Класен дијаграм
-![wordleformsclasses drawio(1)](https://user-images.githubusercontent.com/41647331/176517524-0d04816c-4a52-463d-a52f-ecb594d1103f.png)
+![wordleformsclasses drawio(3)](https://user-images.githubusercontent.com/41647331/176703345-89c92ab6-283f-4e39-8d09-32b6e2aee11b.png)
+
 
